@@ -19,3 +19,7 @@ Keep all three files together and serve them from a web server (GitHub Pages wor
 1. Create a new, empty public repository and add these files (GitHub Desktop: File > Add local repository, then Publish with "Keep this code private" unchecked).
 2. Settings > Pages > Deploy from a branch > `main`, `/ (root)` > Save.
 3. The site appears at `https://<your-username>.github.io/<repository-name>/` — this copy is live at https://shanem73.github.io/msu-campus-atlas-2026/.
+
+## License
+
+Code is released under the [MIT License](LICENSE). Map data in `msu-map.json` is © OpenStreetMap contributors under the [Open Database License](https://www.openstreetmap.org/copyright), which is separate from the code license.
